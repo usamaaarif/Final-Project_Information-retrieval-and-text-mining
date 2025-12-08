@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#131314] text-[#E3E3E3] antialiased;
+    /* Google Dark Mode Background */
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #444746;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #5E5E5E;
+}
+
+/* Utilities */
+.glass-panel {
+  background: rgba(30, 31, 32, 0.95);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.citation-bubble {
+  @apply inline-flex items-center justify-center w-5 h-5 text-[10px] font-bold rounded-full bg-[#A8C7FA]/20 text-[#A8C7FA] cursor-pointer hover:bg-[#A8C7FA]/30 transition-colors ml-1 align-super;
+}

@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+nltk
+gensim
+rank_bm25
+faiss-cpu
+python-multipart
+pypdf
+watchfiles
