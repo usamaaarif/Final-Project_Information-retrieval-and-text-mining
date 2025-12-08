@@ -88,8 +88,8 @@ Visit `http://localhost:5173` to use the application.
 
 ## 📄 Documentation & Reports
 - **Technical Report**: A detailed breakdown of the system architecture and evaluation is available in the last section of `assignment.ipynb`.
-- **Presentation**: Slides summarizing the project are located in `presentation.md`.
+
 
 ## 🤖 AI Attribution
-- **Code Assistance**: Parts of the boilerplate and frontend UI were improved with the help of **Claude 3.5 Sonnet** and **GitHub Copilot**.
+- **Code Assistance**: Parts of the boilerplate and frontend UI were improved with the help of  **GitHub Copilot**.
 - **Debugging**: **Google Gemini** assisted in resolving server reload loops and frontend rendering issues.
